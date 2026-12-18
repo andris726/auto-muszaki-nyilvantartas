@@ -16,7 +16,6 @@ Az **Autó Műszaki Nyilvántartó** egy webalapú nyilvántartó és flottaköv
 - [API végpontok](docs/api/endpoints.md) és [OpenAPI szerződés](docs/api/openapi.yaml)
 - [UI Wireframe-ek](docs/ui/wireframes.md)
 - [Konfiguráció és Secrets](docs/configuration.md)
-- [7. heti tesztlista](docs/testing/week-07-test-list.md)
 
 ## Gyors indítás (Docker Compose – reprodukálható környezet)
 
