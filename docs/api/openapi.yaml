@@ -1,0 +1,60 @@
+openapi: 3.0.3
+info:
+  title: Autó Műszaki Nyilvántartás API
+  version: 1.0.0
+servers:
+  - url: http://localhost:3000
+paths:
+  /health:
+    get:
+      summary: Healthcheck
+      responses:
+        '200':
+          description: Szerver fut
+  /api/vehicles:
+    get:
+      summary: Járművek listázása és keresése
+      parameters:
+        - name: search
+          in: query
+          schema: { type: string }
+        - name: make
+          in: query
+          schema: { type: string }
+        - name: year
+          in: query
+          schema: { type: integer }
+      responses:
+        '200':
+          description: Járművek listája
+    post:
+      summary: Új jármű létrehozása
+      responses:
+        '201':
+          description: Létrehozott jármű
+  /api/services:
+    get:
+      summary: Szervizbejegyzések listázása
+      parameters:
+        - name: vehicle_id
+          in: query
+          schema: { type: integer }
+      responses:
+        '200':
+          description: Szervizek listája
+    post:
+      summary: Új szerviz rögzítése
+      responses:
+        '201':
+          description: Létrehozott szervizbejegyzés
+  /api/inspections:
+    get:
+      summary: Műszaki vizsgák listázása
+      responses:
+        '200':
+          description: Műszaki vizsgák listája
+    post:
+      summary: Új műszaki vizsga rögzítése
+      responses:
+        '201':
+          description: Létrehozott műszaki vizsga
