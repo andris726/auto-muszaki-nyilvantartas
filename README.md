@@ -3,9 +3,9 @@
 Az **Autó Műszaki Nyilvántartó** egy webalapú nyilvántartó és flottakövető rendszer, amely egyetlen központi felületen kezeli a járművek törzsadatait, tulajdonosi kapcsolatait, műszaki vizsgáinak érvényességét és szerviztörténetét.
 
 ## Csapattagok
-- **Tag 1 (Backend, Adatmodell, Docker):** `<Név 1>` (`@<github1>`)
-- **Tag 2 (Követelmények, Műszaki modul, QA/TDD):** `<Név 2>` (`@<github2>`)
-- **Tag 3 (Architektúra, OpenAPI/UI, Szerviz modul):** `<Név 3>` (`@<github3>`)
+- **Tag 1 (Backend, Adatmodell, Docker):** `Andris` (`andris726`)
+- **Tag 2 (Követelmények, Műszaki modul, QA/TDD):** `Ádám` (`banyaiadam05`)
+- **Tag 3 (Architektúra, OpenAPI/UI, Szerviz modul):** `Dominik` (`DMNK01`)
 
 ## Dokumentáció és projektkövetés
 - **GitHub Project board:** `<Illeszd be a GitHub Project URL-jét>`
