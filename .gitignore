@@ -1,0 +1,21 @@
+# Local secrets & environment
+.env
+.env.*
+!.env.example
+secrets/*
+!secrets/.gitkeep
+
+# Node / TypeScript
+node_modules/
+backend/node_modules/
+dist/
+backend/dist/
+coverage/
+backend/coverage/
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
