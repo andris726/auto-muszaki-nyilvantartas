@@ -1,5 +1,6 @@
 import express from "express";
 import { vehicleRouter } from "./modules/vehicles/vehicle.routes";
+import { serviceRouter } from "./modules/services/service.routes";
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -11,6 +12,7 @@ app.get("/health", (_req, res) => {
 });
 
 app.use("/api/vehicles", vehicleRouter);
+app.use("/api/services", serviceRouter);
 
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
