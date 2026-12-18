@@ -1,18 +1,20 @@
 import { Router, Request, Response } from "express";
+import { parseVehicleFilter } from "./vehicle.filter";
 import {
   createVehicle,
   deleteVehicle,
-  findAllVehicles,
   findVehicleById,
+  searchVehicles,
   updateVehicle,
 } from "./vehicle.repository";
 import { validateVehicleInput } from "./vehicle.validation";
 
 export const vehicleRouter = Router();
 
-vehicleRouter.get("/", async (_req: Request, res: Response) => {
+vehicleRouter.get("/", async (req: Request, res: Response) => {
   try {
-    const vehicles = await findAllVehicles();
+    const filter = parseVehicleFilter(req.query as Record<string, unknown>);
+    const vehicles = await searchVehicles(filter);
     res.json(vehicles);
   } catch {
     res
