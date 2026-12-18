@@ -1,3 +1,4 @@
+import { buildVehicleSearchQuery, VehicleFilter } from "./vehicle.filter";
 import { pool } from "../../config/db";
 import { CreateVehicleInput, Vehicle } from "./vehicle.types";
 
@@ -60,4 +61,10 @@ export async function updateVehicle(
 export async function deleteVehicle(id: number): Promise<boolean> {
   const result = await pool.query("DELETE FROM vehicles WHERE id = $1", [id]);
   return (result.rowCount ?? 0) > 0;
+}
+
+export async function searchVehicles(filter: VehicleFilter) {
+  const { text, values } = buildVehicleSearchQuery(filter);
+  const result = await pool.query(text, values);
+  return result.rows;
 }
